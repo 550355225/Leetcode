@@ -5,9 +5,6 @@ __pycache__/
 # Local editor and machine-specific settings
 .vscode/
 
-# Local Codex workflow files, not part of the public problem archive
-leetcode-study-flow/
-
 # Environment and temporary files
 .env
 .venv/

@@ -6,6 +6,32 @@
 
 - `难度XX-题目名.py`：每道题的学习笔记和 Python 解法，文件名前面的数字是按初学者视角估计的难度。
 - `KeyWord.txt`：刷题时积累的英文关键词和中文解释。
+- `leetcode-study-flow/`：Codex 刷题工作流，包括解释题目、先讲思路、通过后归档、维护关键词等规则。
+- `leetcode-study-flow/agents/openai.yaml`：配套 agent 入口说明。
+- `scripts/install-study-flow.ps1`：换电脑后把刷题工作流安装回 Codex 本地 skills 目录的脚本。
+
+## 换电脑恢复
+
+在新电脑上克隆仓库：
+
+```powershell
+git clone https://github.com/550355225/Leetcode.git
+cd Leetcode
+```
+
+安装 Codex 刷题工作流：
+
+```powershell
+.\scripts\install-study-flow.ps1
+```
+
+之后在这个仓库里打开 Codex，继续按之前的方式说：
+
+```text
+Use $leetcode-study-flow ...
+```
+
+或者直接发 LeetCode 题目截图/题干，让 Codex 按这个仓库里的 `leetcode-study-flow` 规则解释、判断思路、给代码和归档。
 
 ## 已整理题目
 
@@ -37,4 +63,3 @@
 
 - `.vscode/`：本机 VS Code 和 Python 解释器路径配置。
 - `__pycache__/`：Python 自动生成的缓存。
-- `leetcode-study-flow/`：本地 Codex 学习流程配置，不属于公开题库内容。
