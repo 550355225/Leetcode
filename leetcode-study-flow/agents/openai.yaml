@@ -1,4 +1,4 @@
 interface:
   display_name: "LeetCode Study Flow"
-  short_description: "Explain LeetCode problems, review user ideas for optimality, and save study notes."
-  default_prompt: "Use $leetcode-study-flow to explain this LeetCode problem, judge whether my idea is optimal, and save accepted solution notes when I ask."
+  short_description: "Explain LeetCode problems, teach practical Python usage, review user ideas, and save study notes."
+  default_prompt: "Use $leetcode-study-flow to explain this LeetCode problem, teach the recommended Python data structures and code idioms, judge whether my idea is optimal, and save accepted solution notes when I ask."

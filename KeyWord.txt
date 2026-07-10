@@ -140,6 +140,11 @@ array of strings: 字符串数组；数组里的每个元素都是一个字符�
 amongst: 在……之中；题目里表示在这一组字符串之间寻找公共前缀。
 empty string: 空字符串；长度为 0 的字符串，写作 ""。
 lowercase English letters: 小写英文字母；a 到 z 这些字母。
+ransom note: 赎金信；这题里表示要拼出来的目标字符串 ransomNote。
+magazine: 杂志；这题里表示可用字符来源字符串 magazine。
+constructed: 被构造出来；题目中表示 ransomNote 能不能由 magazine 里的字母组成。
+letter: 字母；这题里每个小写英文字母都可以看作一个可消耗的字符。
+character count: 字符计数；统计每个字符出现多少次，用来判断数量是否够。
 non-empty: 非空的；不是空字符串。
 reverse words in a string: 反转字符串中的单词；把单词顺序倒过来，但单词内部字母顺序不变。
 sequence: 序列；连续排列的一组字符。
@@ -206,12 +211,32 @@ same element: 同一个元素；这题要求不能把同一个位置的数字用
 exactly one solution: 恰好一个答案；题目保证一定存在且只存在一组满足条件的下标。
 constant extra space: 常数额外空间；不能使用随着输入变大而变大的额外数据结构。
 target: 目标值；题目要求两个数字相加后正好等于这个值。
+positive integers: 正整数；大于 0 的整数，这题里 nums 中每个数都至少是 1。
+subarray: 子数组；数组中连续的一段元素，不能跳着选。
+minimal length: 最小长度；这题要求满足条件的连续子数组里，元素个数尽可能少。
+greater than or equal to: 大于或等于；这题里表示子数组的和必须至少达到 target。
+sliding window: 滑动窗口；用 left 和 right 维护一段连续区间，区间向右扩张或收缩。
+longest substring without repeating characters: 无重复字符的最长子串；从字符串中找一段最长的连续字符，要求里面没有重复字符。
+substring: 子串；字符串中连续的一段字符，不能跳着选。
+duplicate characters: 重复字符；同一个字符在当前子串里出现了两次或更多次。
+without repeating characters: 没有重复字符；当前子串里每个字符最多出现一次。
+symbols and spaces: 符号和空格；这题输入不只包含字母数字，也可能包含标点符号和空格，它们都算字符。
+same length: 相同长度；这题里 words 中每个单词长度都一样，所以可以按固定单词长度切分字符串。
+concatenated string: 拼接字符串；把 words 里的所有单词按某种顺序首尾连在一起形成的字符串。
+permutation: 排列；同一组单词换一种顺序，比如 ["foo", "bar"] 和 ["bar", "foo"] 是不同排列。
+starting indices: 起始下标；满足条件的拼接子串在 s 中开始的位置。
+exactly contains: 精确包含；这题要求窗口里刚好包含 words 中所有单词，数量也要一致，不能多也不能少。
+minimum window substring: 最小覆盖子串；在 s 中找一段最短的连续子串，使它包含 t 里的所有字符。
+every character: 每一个字符；这题要求 t 中出现的每个字符都要被窗口包含。
+including duplicates: 包括重复项；如果 t 里某个字符出现多次，窗口里也必须至少出现同样多次。
+uppercase and lowercase: 大写和小写；这题里大小写字母都可能出现，并且 A 和 a 是不同字符。
 input array is sorted: 输入数组已经排好序；这题可以利用升序特点用双指针从两边往中间找。
 3Sum: 三数之和；从数组中找三个不同位置的数字，让它们的和等于 0。
 triplets: 三元组；这题里表示由三个数字组成的一组答案。
 duplicate triplets: 重复三元组；数字内容相同的三元组，题目要求结果中不能重复出现。
 solution set: 答案集合；所有满足条件且不重复的三元组组成的结果。
 sum up to: 加起来等于；这题里表示三个数字的和等于 0。
+distinct: 不同的、互不重复的；这题里 distinct triplets 表示结果里的三元组不能重复，数字内容相同就算重复。
 container with most water: 盛最多水的容器；从数组中选两根柱子，让它们和 x 轴围成能装最多水的容器。
 vertical lines: 垂直线；这题里每个 height[i] 表示一根从 x 轴向上画出的竖线。
 endpoints: 端点；线段的两个端点，这题中第 i 根线从 (i, 0) 到 (i, height[i])。
@@ -219,3 +244,107 @@ x-axis: x 轴；容器的底边，宽度由两个下标之间的距离决定。
 maximum amount: 最大数量；这题里表示容器最多可以装多少水。
 slant: 倾斜；题目说不能倾斜容器，所以两边必须保持垂直。
 shorter line: 较短的线；容器水位由左右两根线中较矮的一根决定。
+valid: 有效的、合法的；这题里表示当前数独盘面没有违反行、列、九宫格的重复规则。
+Sudoku board: 数独棋盘；这题固定是 9 x 9 的二维字符数组。
+filled cells: 已填的格子；不是 "." 的格子，只有这些格子需要检查。
+validate: 验证；检查输入是否满足题目规定的规则。
+row: 行；横向的一排格子。
+column: 列；纵向的一排格子。
+sub-box: 小宫格；这题里指每个 3 x 3 的九宫格区域。
+grid: 网格；整个 9 x 9 数独盘面。
+repetition: 重复；同一行、同一列或同一个 3 x 3 小宫格里出现相同数字。
+partially filled: 部分填好的；棋盘里有些位置已经是数字，有些位置还是 "."。
+solvable: 可解的；能不能最终解成完整数独。注意这题不要求判断可解性。
+set: 集合；Python 里的数据结构，用来保存不重复的元素，并且可以快速判断某个元素是否已经出现。
+seen: 已经见过的；代码里常用作变量名，表示把之前遇到过的内容记录下来。
+integer division: 整数除法；Python 中的 // 会只保留除法结果的整数部分，比如 4 // 3 等于 1。
+box: 宫格、小盒子；这题里表示数独中的某一个 3 x 3 区域。
+matrix: 矩阵；二维数组，可以理解为有行和列的表格。
+m x n: m 行 n 列；m 表示行数，n 表示列数。
+elements: 元素；矩阵里的每一个数字。
+spiral order: 螺旋顺序；按右、下、左、上的方向一圈一圈向里面走。
+boundary: 边界；当前还没有走过的最上、最下、最左、最右范围。
+top: 上边界；当前还没有遍历的第一行。
+bottom: 下边界；当前还没有遍历的最后一行。
+left: 左边界；当前还没有遍历的第一列。
+right: 右边界；当前还没有遍历的最后一列。
+rotate image: 旋转图像；这题里把 n x n 矩阵顺时针旋转 90 度。
+n x n: n 行 n 列；行数和列数相等的正方形矩阵。
+2D matrix: 二维矩阵；用二维数组表示的表格结构。
+90 degrees: 90 度；四分之一个整圆，这题要求顺时针转 90 度。
+clockwise: 顺时针方向；像钟表指针转动的方向。
+transpose: 转置；把矩阵沿主对角线翻转，使 matrix[i][j] 和 matrix[j][i] 交换。
+reverse row: 反转每一行；把一行里的元素左右交换顺序。
+another 2D matrix: 另一个二维矩阵；这题禁止新建另一个矩阵来保存旋转结果。
+set matrix zeroes: 矩阵置零；如果某个元素是 0，就把它所在的整行和整列都改成 0。
+integer matrix: 整数矩阵；矩阵里的每个元素都是整数。
+entire row: 整行；某个元素所在的那一整行。
+entire column: 整列；某个元素所在的那一整列。
+zeroes: 零；这题里表示要把指定行和列的元素都设置成 0。
+marker: 标记；先记录哪些行和列需要被置零，后面再统一处理。
+first row: 第一行；常用作标记区域，也需要额外记录它本身是否要置零。
+first column: 第一列；常用作标记区域，也需要额外记录它本身是否要置零。
+game of life: 生命游戏；一种细胞自动机，根据周围细胞状态同时更新下一代状态。
+cellular automaton: 细胞自动机；由很多格子组成，每个格子按固定规则从当前状态变成下一状态。
+live cell: 活细胞；题目里用 1 表示。
+dead cell: 死细胞；题目里用 0 表示。
+eight neighbors: 八个邻居；一个格子周围的上、下、左、右和四个斜方向格子。
+under-population: 人口过少；活细胞周围活邻居少于 2 个时会死亡。
+over-population: 人口过多；活细胞周围活邻居多于 3 个时会死亡。
+reproduction: 繁殖；死细胞周围正好有 3 个活邻居时会变成活细胞。
+next generation: 下一代；所有细胞按规则同时更新后的新状态。
+current state: 当前状态；更新前的棋盘状态，判断规则时必须以它为准。
+next state: 下一状态；更新后每个细胞应该变成的状态。
+simultaneously: 同时地；所有细胞必须根据旧状态一起更新，不能让先改的格子影响后面的判断。
+births and deaths: 出生和死亡；死细胞变活、活细胞变死，这些变化要同时发生。
+isomorphic: 同构的；这题里表示两个字符串的字符替换关系保持一致，可以按同一种映射变成对方。
+determine: 判断、确定；题目里表示要返回两个字符串是否满足同构关系。
+replaced: 被替换；这题里表示 s 中的字符可以替换成另一个字符来得到 t。
+preserving: 保持；preserving the order 表示替换字符时不能改变字符原来的顺序。
+order of characters: 字符顺序；字符串中字符从左到右出现的顺序。
+map: 映射；这题里表示一个字符固定对应到另一个字符，例如 e -> a。
+map to itself: 映射到自己；一个字符可以保持不变，例如 a -> a。
+identical: 完全相同的；题目例子里表示经过替换后两个字符串可以变成一样。
+valid ascii character: 有效 ASCII 字符；这题里 s 和 t 不只可能是小写字母，也可能包含其他 ASCII 字符。
+word pattern: 单词规律；这题里表示 pattern 里的字母和 s 里的单词要形成固定的一一对应关系。
+follow: 遵循、符合；题目里表示字符串 s 是否符合 pattern 给出的规律。
+full match: 完全匹配；pattern 中每个字母都要和 s 中每个单词一一对应，长度和映射都要匹配。
+bijection: 双射、一一对应；一个 pattern 字母只能对应一个单词，一个单词也只能对应一个 pattern 字母。
+non-empty word: 非空单词；s 中被空格分开的每个单词都至少有一个字符。
+exactly one unique word: 恰好一个唯一单词；题目里表示每个 pattern 字母只能固定映射到一个单词。
+exactly one letter: 恰好一个字母；题目里表示每个唯一单词也只能固定映射回一个 pattern 字母。
+dictionary: 字典；Python 中用 key 到 value 的形式保存映射关系，比如 pattern 字母到单词。
+split: 分割；Python 字符串方法，常用 s.split() 把句子按空格拆成单词列表。
+zip: 并排遍历；Python 中用来同时遍历多个可遍历对象的同位置元素。
+valid anagram: 有效的字母异位词；两个字符串包含完全相同的字符和次数，只是顺序可以不同。
+anagram: 字母异位词；由相同字母重新排列形成的字符串，例如 anagram 和 nagaram。
+rearrange: 重新排列；改变字符顺序，但不改变每个字符出现的次数。
+same frequency: 相同频率；每个字符出现次数完全一样。
+sorting: 排序；把字符按固定顺序排列，用来比较两个字符串是否由相同字符组成。
+Counter: Python collections 里的计数工具，可以直接统计每个字符出现次数。
+Unicode character: Unicode 字符；比普通英文小写字母范围更大的字符集合，例如中文、emoji 或带重音字符。
+adapt solution: 调整解法；根据输入范围变化选择不同数据结构，例如从 26 位数组改成字典或 Counter。
+group anagrams: 字母异位词分组；把互为字母异位词的字符串放到同一个列表里。
+group together: 分到一起；题目里表示相同类型的字符串要放进同一个小组。
+any order: 任意顺序；这题里表示返回的分组顺序、组内字符串顺序都可以不同。
+array of strings: 字符串数组；数组里的每个元素都是一个字符串。
+form each other: 互相形成；这些字符串可以通过重新排列字符变成彼此。
+signature: 特征标识；用来代表一组字母异位词的共同 key，例如排序后的字符串或字符计数元组。
+defaultdict: Python collections 里的字典变体，访问不存在的 key 时可以自动创建默认值。
+tuple: 元组；不可变序列，可以作为字典 key。
+dict values: 字典的所有 value；这题最后可以把字典里的每个分组列表取出来作为答案。
+two sum: 两数之和；从数组中找两个不同位置的数字，使它们相加等于 target。
+indices of the two numbers: 两个数字的下标；这题要返回位置，不是返回数字本身。
+hash map: 哈希表；Python 里通常用 dict 实现，用来快速查找某个数字是否已经出现过。
+complement: 补数；为了凑出 target，当前数字 num 需要的另一个数字是 target - num。
+enumerate: Python 遍历工具；同时拿到元素的下标和值，例如 for i, num in enumerate(nums)。
+brute force: 暴力枚举；尝试所有两个数的组合，通常是 O(n^2)。
+less than O(n^2): 小于 O(n^2)；题目追问希望用更快的方法，例如哈希表 O(n)。
+happy number: 快乐数；一个数不断变成各位数字平方和，最终能变成 1 的数。
+sum of the squares: 平方和；把每一位数字平方后再加起来。
+digits: 数位；一个数字中的每一位，例如 19 的数位是 1 和 9。
+repeat the process: 重复这个过程；不断把当前数字替换成各位数字平方和。
+loops endlessly: 无限循环；过程一直在某几个数字之间重复，永远到不了 1。
+cycle: 环、循环；某个数字再次出现，说明后面会重复同样过程。
+ends in 1: 最终到达 1；快乐数的判断标准。
+modulo: 取余；Python 中 % 可以取出数字除以 10 后的余数，也就是个位数。
